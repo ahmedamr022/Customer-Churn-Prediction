@@ -1,0 +1,62 @@
+# ========================================
+# Python
+# ========================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env/
+.venv/
+env/
+venv/
+ENV/
+
+# Distribution / packaging
+*.egg-info/
+*.egg
+dist/
+build/
+
+# ========================================
+# Jupyter Notebook
+# ========================================
+
+# Checkpoint files
+.ipynb_checkpoints/
+
+# ========================================
+# Dataset files (too large for GitHub)
+# ========================================
+
+dataset/customer_churn_dataset_train.csv
+dataset/X_processed.csv
+dataset/y.csv
+
+# ========================================
+# OS generated files
+# ========================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+
+# Linux
+*~
+
+# ========================================
+# IDE / Editor files
+# ========================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
